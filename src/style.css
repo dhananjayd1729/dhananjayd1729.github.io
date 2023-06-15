@@ -1,0 +1,294 @@
+/* Global Styles */
+/* Fonts */
+
+body {
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Oswald', sans-serif;
+}
+
+p {
+  font-family: 'Lora', serif;
+}
+
+
+
+
+/* Header Styles */
+.sticky-header {
+  position: sticky;
+  top: 0;
+  background-color: #f9f9f9;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.left-corner h1 {
+  margin: 5px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 5px;
+}
+
+/* Section Styles */
+
+section {
+  padding: 50px 0;
+  text-align: center;
+}
+
+#about .profile {
+  margin: auto;
+  max-width: 400px;
+}
+
+#about .profile img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+ /* #skills */
+
+.skill-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.skill {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 50px 20px;
+}
+
+.skill img {
+  width: 100%;
+  height: 100%;
+  /* object-fit: cover; */
+  transition: transform 1s ease;
+}
+
+.skill-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.7s;
+}
+
+
+
+.skill:hover img {
+  transform: rotate(360deg);
+}
+
+.skill:hover .skill-overlay {
+  opacity: 1;
+}
+
+@media screen and (max-width: 600px) {
+  .skills-container {
+    flex-direction: column;
+  }
+}
+
+
+#contact form {
+  max-width: 400px;
+  margin: auto;
+}
+
+#contact form input,
+#contact form textarea,
+#contact form button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+#contact form button {
+  background-color: #333;
+  color: #fff;
+  border: none;
+}
+
+
+/* Project Section Styles */
+
+#projects {
+  padding: 50px 0;
+  text-align: center;
+}
+
+#projects h2 {
+  margin-bottom: 30px;
+}
+
+.project-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.project {
+  width: 300px;
+  padding: 20px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.project img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  margin: auto;
+  border-radius: 5px;
+}
+
+.project h3 {
+  margin-top: 10px;
+}
+
+.project p {
+  margin-top: 10px;
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background-color: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+
+/* Work Experience Section Animations */
+
+h2 {
+  text-align: center;
+}
+.work-experience {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.work-experience ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.work-experience li {
+  margin-bottom: 10px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease-out forwards;
+}
+
+.work-experience .company {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.work-experience .position {
+  font-style: italic;
+}
+
+.work-experience .duration {
+  color: #888;
+}
+
+.work-experience .details {
+  margin-top: 10px;
+}
+
+.work-experience .details ul {
+  margin-left: 20px;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Footer Styles */
+
+footer {
+  background-color: #f9f9f9;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.social-links {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.social-links li {
+  margin: 0 10px;
+}
+
+.social-links li a {
+  text-decoration: none;
+}
+
+.social-links li a img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 50%;
+}
