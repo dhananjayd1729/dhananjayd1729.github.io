@@ -125,11 +125,23 @@ section {
   opacity: 1;
 }
 
-@media screen and (max-width: 600px) {
+/* Media query for screens up to 768px */
+@media (max-width: 768px) {
+  .skills {
+    justify-content: flex-start;
+    padding: 0 20px;
+  }
+
+  .skill {
+    margin: 20px;
+  }
+}
+
+/* @media screen and (max-width: 600px) {
   .skills-container {
     flex-direction: column;
   }
-}
+} */
 
 
 #contact form {
